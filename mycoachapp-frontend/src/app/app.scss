@@ -1,0 +1,143 @@
+
+app-root {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #607d8b;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar .menu {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.navbar .menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar .menu a.active {
+  border-bottom: 2px solid #ffffff;
+}
+
+
+.slogan-section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background-color: #f0f0f0; 
+  overflow: hidden;
+  padding: 2rem;
+  border-radius: 12px;
+}
+
+.slogan-section app-slogan {
+  width: 100%;
+  background-color: #f0f0f0; 
+  box-shadow: none;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+
+.business-description-section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.business-description-section app-business-description {
+  width: 100%;
+  
+  background: transparent;
+  border-radius: 12px;
+  padding: 1.8rem;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  
+  overflow: hidden;
+  
+}
+
+.business-description-section app-business-description:hover {
+  transform: translateY(-5px);
+}
+
+
+.business-contact-section app-contact-form {
+  width: 100%;
+  background: transparent; 
+  border-radius: 14px;     
+  padding: 1.8rem;
+  box-shadow: none;        
+}
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+
+app-footer {
+  flex-shrink: 0;
+  width: 100%;
+  background-color: #2c3e50;
+  color: white;
+  padding: 1rem 2rem;
+  text-align: center;
+  margin-top: auto;
+  border: none;
+  box-shadow: none;
+  display: block;
+}
+
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  padding: 2rem;
+  width: 100%;
+  background: linear-gradient(to bottom, #f0f4f8, #ffffff);
+}
+
+
+.main-content section:not(.business-contact-section):not(.slogan-section) {
+  background: linear-gradient(135deg, #e0e0e0, #ffffff);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  width: 100%;
+  transition: transform 0.3s ease;
+}
+
+.main-content section:not(.business-contact-section):not(.slogan-section):hover {
+  transform: translateY(-5px);
+}

@@ -1,0 +1,29 @@
+<mat-toolbar class="navbar">
+    <div class="logo-container">
+        <img src="assets/gallery/logo.png" alt="Logo" class="logo-img" />
+        <span class="logo-text">MyCoachApp</span>
+    </div>
+
+    <span class="spacer"></span>
+
+
+    <nav class="menu desktop-menu">
+        <a mat-button *ngFor="let item of menuItems" [routerLink]="item.path"
+            [aria-label]="labelTranslations[item.label]">
+            {{ labelTranslations[item.label] }}
+        </a>
+    </nav>
+
+
+    <button mat-icon-button class="menu-toggle mobile-menu" (click)="toggleMenu()">
+        <mat-icon>menu</mat-icon>
+    </button>
+</mat-toolbar>
+
+
+<nav class="mobile-panel" [class.open]="mobileMenuOpen">
+    <a *ngFor="let item of menuItems" (click)="toggleMenu()" [routerLink]="item.path"
+        [attr.aria-label]="labelTranslations[item.label]">
+        {{ labelTranslations[item.label] }}
+    </a>
+</nav>

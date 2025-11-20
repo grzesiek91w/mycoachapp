@@ -1,0 +1,88 @@
+.transformations-section {
+  background: linear-gradient(135deg, #e0e0e0, #ffffff);
+  padding: 2rem;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.transformations-section h2 {
+  font-size: 2rem;
+  color: #2c3e50;
+  font-weight: 700;
+}
+
+.transformations-section .lead {
+  font-size: 1.15rem;
+  color: #333;
+  font-weight: 500;
+}
+
+
+.transformations-gallery {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.single-transformation {
+  display: flex;
+  justify-content: center;
+}
+
+.single-transformation img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+
+@media (max-width: 768px) {
+  .transformations-section {
+      padding: 1.6rem;
+  }
+
+  .transformations-section h2 {
+      font-size: 1.7rem;
+  }
+
+  .transformations-section .lead {
+      font-size: 1rem;
+  }
+
+  .transformations-gallery {
+      flex-direction: column;
+      gap: 1.2rem;
+  }
+
+  .single-transformation img {
+      max-width: 420px;
+      margin: 0 auto;
+  }
+}
+
+
+@media (max-width: 420px) {
+  .transformations-section {
+      padding: 1.2rem;
+      border-radius: 10px;
+  }
+
+  .transformations-section h2 {
+      font-size: 1.5rem;
+  }
+
+  .transformations-section .lead {
+      font-size: 0.95rem;
+  }
+
+  .single-transformation img {
+      max-width: 100%;
+  }
+}

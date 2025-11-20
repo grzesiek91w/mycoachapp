@@ -1,0 +1,30 @@
+<section class="contact-form-section">
+    <h2>Zostaw kontakt</h2>
+
+    <form [formGroup]="contactForm" (ngSubmit)="onSubmit()">
+
+        <div class="form-row">
+
+            <app-form-input [label]="labels.name" [control]="nameControl" class="form-field">
+            </app-form-input>
+
+
+            <app-form-input [label]="labels.email" [control]="emailControl" class="form-field">
+            </app-form-input>
+        </div>
+
+
+        <app-form-textarea [label]="labels.message" [control]="messageControl" class="form-field">
+        </app-form-textarea>
+
+
+        <button mat-raised-button color="primary" type="submit" [disabled]="submitting">
+            {{ submitting ? labels.sending : labels.send }}
+        </button>
+
+
+        <p class="success" *ngIf="successMessage">{{ successMessage }}</p>
+        <p class="error" *ngIf="errorMessage">{{ errorMessage }}</p>
+
+    </form>
+</section>

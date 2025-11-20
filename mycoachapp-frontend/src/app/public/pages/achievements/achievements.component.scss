@@ -1,0 +1,106 @@
+
+.achievements-box {
+    background: linear-gradient(135deg, #e0e0e0, #ffffff);
+    padding: 2rem;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.4rem;
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    box-sizing: border-box;
+  }
+  
+  
+  .achievements-box h2 {
+    font-size: 2rem;
+    text-align: center;
+    color: #2c3e50;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+  }
+  
+  
+  .achievements-box .lead {
+    text-align: center;
+    font-size: 1.15rem;
+    font-weight: 500;
+    color: #333;
+  }
+  
+  
+  .achievements-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  
+  .achievements-list li {
+    font-size: 1.1rem;
+    color: #444;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+  
+  
+  .achievements-list li span {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #2c3e50;
+    min-width: 50px;
+  }
+  
+  
+  @media (max-width: 768px) {
+    .achievements-box {
+      padding: 1.6rem;
+    }
+  
+    .achievements-box h2 {
+      font-size: 1.7rem;
+    }
+  
+    .achievements-box .lead {
+      font-size: 1.05rem;
+    }
+  
+    .achievements-list li {
+      font-size: 1rem;
+    }
+  
+    .achievements-list li span {
+      font-size: 1.25rem;
+    }
+  }
+  
+  
+  @media (max-width: 420px) {
+    .achievements-box {
+      padding: 1.3rem;
+      border-radius: 10px;
+    }
+  
+    .achievements-box h2 {
+      font-size: 1.5rem;
+    }
+  
+    .achievements-box .lead {
+      font-size: 1rem;
+    }
+  
+    .achievements-list li {
+      font-size: 0.95rem;
+    }
+  
+    .achievements-list li span {
+      font-size: 1.15rem;
+      min-width: 35px;
+    }
+  }
+  

@@ -1,0 +1,130 @@
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #607d8b !important;  
+  color: white !important;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+
+.mat-toolbar {
+  background: #607d8b !important;
+  color: white !important;
+}
+
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+
+.logo-img {
+  height: 42px;
+  width: auto;
+  filter: none;          
+  opacity: 1;   
+}
+
+
+.logo-text {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: white;
+  letter-spacing: 0.5px;
+}
+
+
+.spacer {
+  flex: 1;
+}
+
+
+.desktop-menu {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.desktop-menu a {
+  color: white !important;
+  font-weight: 500;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.desktop-menu a:hover {
+  opacity: 0.8;
+}
+
+
+.menu-toggle {
+  display: none;
+  color: white !important;
+}
+
+
+.mobile-panel {
+  display: none;
+  flex-direction: column;
+  background: #607d8b;
+  width: 100%;
+  padding: 1rem;
+  gap: 1rem;
+}
+
+.mobile-panel a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+
+.mobile-panel.open {
+  display: flex;
+}
+
+
+@media (max-width: 768px) {
+
+  .desktop-menu {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .logo-img {
+    height: 34px;
+  }
+
+  .logo-text {
+    font-size: 1.2rem;
+  }
+}
+
+
+@media (max-width: 420px) {
+
+  .navbar {
+    padding: 0.7rem 1rem;
+  }
+
+  .logo-img {
+    height: 30px;
+  }
+
+  .logo-text {
+    font-size: 1.05rem;
+  }
+
+  .mobile-panel a {
+    font-size: 1rem;
+  }
+}

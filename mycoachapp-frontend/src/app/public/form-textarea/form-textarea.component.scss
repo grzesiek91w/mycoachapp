@@ -1,0 +1,14 @@
+.full-width {
+    width: 100%;
+  }
+
+  ::ng-deep .mat-mdc-form-field-error {
+    color: #d32f2f !important; 
+    font-size: 0.85rem;
+    margin-top: 0.25rem;
+  }
+
+  
+.mat-form-field {
+  margin-bottom: 1rem;
+}

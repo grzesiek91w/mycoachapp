@@ -1,0 +1,98 @@
+<section class="book-training-box">
+
+    <h2>Zarezerwuj Trening</h2>
+
+    <p class="lead">
+        Wybierz dogodny termin i godzinę treningu. Skontaktujemy się, aby potwierdzić Twoją rezerwację.
+    </p>
+
+    <form [formGroup]="bookingForm" (ngSubmit)="submitBooking()" class="booking-grid">
+
+
+        <mat-form-field appearance="fill">
+            <mat-label>Imię i nazwisko</mat-label>
+            <input matInput formControlName="name" placeholder="Wpisz swoje imię">
+
+            @if (f['name'].touched && f['name'].hasError('required')) {
+            <mat-error>To pole jest wymagane.</mat-error>
+            }
+        </mat-form-field>
+
+
+        <mat-form-field appearance="fill">
+            <mat-label>Email</mat-label>
+            <input matInput type="email" formControlName="email" placeholder="Twój email">
+
+            @if (f['email'].touched && f['email'].hasError('required')) {
+            <mat-error>Email jest wymagany.</mat-error>
+            }
+
+            @if (f['email'].touched && f['email'].hasError('email')) {
+            <mat-error>Podaj poprawny adres email.</mat-error>
+            }
+        </mat-form-field>
+
+
+        <mat-form-field appearance="fill">
+            <mat-label>Telefon</mat-label>
+            <input matInput type="tel" formControlName="phone" placeholder="Numer telefonu">
+
+            @if (f['phone'].touched && f['phone'].hasError('required')) {
+            <mat-error>Numer telefonu jest wymagany.</mat-error>
+            }
+
+            @if (f['phone'].touched && f['phone'].hasError('pattern')) {
+            <mat-error>Podaj poprawny numer telefonu.</mat-error>
+            }
+        </mat-form-field>
+
+
+        <mat-form-field appearance="fill">
+            <mat-label>Data treningu</mat-label>
+            <input matInput [matDatepicker]="picker" formControlName="date">
+            <mat-datepicker-toggle matSuffix [for]="picker"></mat-datepicker-toggle>
+            <mat-datepicker #picker></mat-datepicker>
+
+            @if (f['date'].touched && f['date'].hasError('required')) {
+            <mat-error>Data jest wymagana.</mat-error>
+            }
+
+            @if (f['date'].touched && f['date'].hasError('pastDate')) {
+            <mat-error>Wybierz datę późniejszą niż dzisiaj.</mat-error>
+            }
+        </mat-form-field>
+
+
+        <mat-form-field appearance="fill">
+            <mat-label>Godzina</mat-label>
+
+            <mat-select formControlName="time">
+                @for (slot of availableTimes; track slot) {
+                <mat-option [value]="slot">{{ slot }}</mat-option>
+                }
+                @empty {
+                <mat-option disabled>Brak dostępnych godzin</mat-option>
+                }
+            </mat-select>
+
+            @if (f['time'].touched && f['time'].hasError('required')) {
+            <mat-error>Godzina jest wymagana.</mat-error>
+            }
+        </mat-form-field>
+
+
+        <button mat-raised-button color="primary" class="submit-btn" type="submit" [disabled]="bookingForm.invalid">
+            Zarezerwuj
+        </button>
+
+        @if (successMessage) {
+        <p class="success">{{ successMessage }}</p>
+        }
+
+        @if (errorMessage) {
+        <p class="error">{{ errorMessage }}</p>
+        }
+
+    </form>
+
+</section>
